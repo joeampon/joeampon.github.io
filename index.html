@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Joseph Amponsah</title>
-  <meta name="description" content="Joseph Amponsah, PhD candidate in Mechanical Engineering at Iowa State University: waste-to-fuel and sustainable aviation fuel, techno-economic and life cycle assessment, gasification, machine learning and CFD.">
+  <meta name="description" content="Joseph Amponsah, PhD candidate at Iowa State University: AI and machine learning for clean fuels, physics-informed models of gasification, sustainable aviation fuel, techno-economic and life cycle assessment, and CFD.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,30 +19,34 @@
       <div>
         <h2 class="name">Joseph Amponsah</h2>
         <div class="role">PhD Candidate, Mechanical Engineering, Iowa State University</div>
-        <p>I work on turning municipal solid waste, plastics and biomass into low-carbon fuels, with a focus on sustainable aviation fuel. I build process models of waste-to-fuel plants and use them for techno-economic analysis and life cycle assessment, and I use computational fluid dynamics and machine learning to understand the reactors at the heart of those plants.</p>
+        <p>I build AI and machine learning tools, grounded in physics, for turning municipal solid waste, plastics and biomass into sustainable aviation fuel and other low-carbon fuels. My work runs from the reactor to the whole plant: machine learning and CFD for gasifiers and fluidized beds, and process models that feed techno-economic analysis and life cycle assessment.</p>
       </div>
     </section>
 
-    <p>A question runs through my recent work: how far can we trust the models we use to design these plants? Gasification is a good example. Machine-learning models of syngas often look accurate in published studies, yet they are rarely tested on a gasifier they have never seen. I built <a href="software.html">GasBench</a>, an open benchmark that tests exactly that, and I study what published gasification data can and cannot tell us.</p>
+    <p>One question drives most of what I do: when can we trust an AI model with a real engineering decision? Machine-learning models of gasification often look accurate in published papers, but they are almost never tested on a reactor they have not seen. So I built <a href="software.html">GasBench</a>, an open benchmark of 336 gasification runs from 25 studies that tests models the hard way, on whole studies held out from training. The answer so far is humbling: models that look strong on a random split do little better than the average when they meet a new study.</p>
 
-    <p>I started as a mechanical engineer, trained at Cape Coast Technical University in Ghana. My early research used CFD on a wide range of flows, from stirred tanks and packed beds to hydrogen safety in nuclear plants and blood flow in heart valves. That background in transport phenomena is what I bring to fuels and process systems today.</p>
+    <p>That result shapes my current work. I am building models that know the physics, machine learning built on mass and element balances, so that predictions stay within what the chemistry allows and are judged honestly before anyone relies on them. I see this as what AI for science should be: fast, useful, and clear about where it stops working.</p>
 
-    <p>I expect to complete my PhD in spring 2027 and am open to postdoctoral and research scientist positions.</p>
+    <p>I started as a mechanical engineer, trained at Cape Coast Technical University in Ghana. My early research used CFD on a wide range of flows, from stirred tanks and packed beds to hydrogen safety in nuclear plants and blood flow in heart valves. That grounding in transport phenomena is what I bring to AI for energy today.</p>
+
+    <p>I expect to complete my PhD in spring 2027 and am open to postdoctoral and research scientist positions, especially at national laboratories.</p>
 
     <h2>Research interests</h2>
     <ul class="tags">
+      <li>AI for energy and fuels</li>
+      <li>Physics-informed machine learning</li>
+      <li>Trustworthy ML and benchmarking</li>
+      <li>Surrogate modeling</li>
+      <li>Gasification</li>
       <li>Sustainable aviation fuel</li>
-      <li>Waste-to-fuel processes</li>
       <li>Techno-economic analysis</li>
       <li>Life cycle assessment</li>
-      <li>Gasification</li>
-      <li>Machine learning validation</li>
       <li>Computational fluid dynamics</li>
       <li>Fluidized beds</li>
     </ul>
 
     <h2>Tools</h2>
-    <p>Process modeling in BioSTEAM; life cycle assessment with GREET and openLCA; CFD with MFiX and discrete-phase models; Python for data analysis and machine learning.</p>
+    <p>Python for machine learning and data analysis (scikit-learn, pandas); process modeling in BioSTEAM; life cycle assessment with GREET and openLCA; CFD with MFiX and discrete-phase models.</p>
   </main>
 
   <footer class="site-footer" id="site-footer"></footer>
