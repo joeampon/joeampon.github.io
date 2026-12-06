@@ -19,17 +19,29 @@
       <div>
         <h2 class="name">Joseph Amponsah</h2>
         <div class="role">PhD Candidate, Mechanical Engineering, Iowa State University</div>
-        <p>I build AI and machine learning tools, grounded in physics, for turning municipal solid waste, plastics and biomass into sustainable aviation fuel and other low-carbon fuels. My work runs from the reactor to the whole plant: machine learning and CFD for gasifiers and fluidized beds, and process models that feed techno-economic analysis and life cycle assessment.</p>
+        <p>I build AI and machine learning tools, grounded in physics, that help turn what we throw away into the fuel that flies planes. My work joins three things that rarely sit in one place: machine learning, computational fluid dynamics, and the techno-economic and life cycle models that decide whether a clean-fuel plant ever gets built.</p>
       </div>
     </section>
 
-    <p>One question drives most of what I do: when can we trust an AI model with a real engineering decision? Machine-learning models of gasification often look accurate in published papers, but they are almost never tested on a reactor they have not seen. So I built <a href="software.html">GasBench</a>, an open benchmark of 336 gasification runs from 25 studies that tests models the hard way, on whole studies held out from training. The answer so far is humbling: models that look strong on a random split do little better than the average when they meet a new study.</p>
+    <h2>The problem I care about</h2>
+    <p>Every day, cities send mountains of plastic, paper, food scraps and wood to landfill. At the same time, aviation has almost no practical way to cut its carbon emissions except to change the fuel itself. Gasification links these two problems. Heat the waste with a little oxygen or steam and it breaks down into syngas, a mix of hydrogen, carbon monoxide, carbon dioxide and methane, which can then be built back up into jet fuel.</p>
+    <p>On paper it is elegant. In practice it is hard. Waste is messy and never the same twice, the reactors are hot, turbulent and difficult to see inside, and a plant costs hundreds of millions of dollars. Engineers have to decide what to build long before they can test it at full scale. Models carry those decisions, and increasingly those models are built with machine learning.</p>
 
-    <p>That result shapes my current work. I am building models that know the physics, machine learning built on mass and element balances, so that predictions stay within what the chemistry allows and are judged honestly before anyone relies on them. I see this as what AI for science should be: fast, useful, and clear about where it stops working.</p>
+    <h2>The question that drives me</h2>
+    <p>That raises a question I could not stop asking: <strong>when can we trust an AI model with a real engineering decision?</strong></p>
+    <p>Published machine-learning models of gasification often report impressive accuracy. But when I looked closely, I found that almost all of them are tested on data from the same reactors they learned from. That is like grading a student on the exact questions they studied. The real test is a reactor the model has never seen, and almost nobody was running it.</p>
+    <p>So I built <a href="software.html">GasBench</a>, an open benchmark of 336 carefully checked gasification runs from 25 independent studies, with every value traced back to its original paper. It tests models the hard way: it hides entire studies during training and asks the model to predict them. The result was humbling. Models that look strong on the usual random test do little better than simply predicting the average once they meet a new study. That is not a failure of any one algorithm. It tells us something important about the data our field has been relying on, and it gives everyone a fair, shared test to beat.</p>
 
-    <p>I started as a mechanical engineer, trained at Cape Coast Technical University in Ghana. My early research used CFD on a wide range of flows, from stirred tanks and packed beds to hydrogen safety in nuclear plants and blood flow in heart valves. That grounding in transport phenomena is what I bring to AI for energy today.</p>
+    <h2>Where I am going</h2>
+    <p>If pure data is not enough, the answer is to give the models what the data cannot: physics. My current work builds machine learning on top of mass and element balances, so that a model's predictions always respect what the chemistry allows. Early results suggest that a model built this way can match the best machine-learning models while staying physically honest, and that is the direction I want to push. I also use CFD of fluidized beds to understand how particles of plastic and biomass mix and separate inside the reactor, because that is often where the real behaviour is decided.</p>
+    <p>I think of this as what AI for science should be: fast enough to be useful, grounded enough to be trusted, and always clear about where it stops working. Clean-fuel technology cannot afford models that only look good on paper.</p>
 
-    <p>I expect to complete my PhD in spring 2027 and am open to postdoctoral and research scientist positions, especially at national laboratories.</p>
+    <h2>How I got here</h2>
+    <p>I started as a mechanical engineer at Cape Coast Technical University in Ghana. My early research used CFD on a remarkably wide range of flows: mixing in stirred tanks, flow through packed beds, hydrogen safety in nuclear plants, and blood flow through heart valves. Each problem taught me the same lesson, that the details of how fluids and particles move decide how a system behaves.</p>
+    <p>At Iowa State University I carried that lesson into energy. I now build process models of waste-to-fuel plants, measure their cost and carbon footprint through techno-economic analysis and life cycle assessment, and bring machine learning into the reactor models at their core. I have also studied energy access, including solar-powered electric cooking. Across all of it, I am interested in the same thing: making clean energy decisions with models we can actually trust.</p>
+
+    <h2>What I am looking for</h2>
+    <p>I expect to complete my PhD in spring 2027. I am looking for postdoctoral and research scientist positions, especially at national laboratories, where AI, simulation and energy systems meet. If you work on AI for science, clean fuels or trustworthy modelling, I would be glad to talk.</p>
 
     <h2>Research interests</h2>
     <ul class="tags">
@@ -47,6 +59,9 @@
 
     <h2>Tools</h2>
     <p>Python for machine learning and data analysis (scikit-learn, pandas); process modeling in BioSTEAM; life cycle assessment with GREET and openLCA; CFD with MFiX and discrete-phase models.</p>
+
+    <h2>Explore</h2>
+    <p><a href="research.html">My research in more depth</a> &nbsp;·&nbsp; <a href="publications.html">Publications</a> &nbsp;·&nbsp; <a href="software.html">GasBench and other software</a> &nbsp;·&nbsp; <a href="cv.html">CV</a></p>
   </main>
 
   <footer class="site-footer" id="site-footer"></footer>
