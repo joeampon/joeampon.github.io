@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Joseph Amponsah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="frame">
+  <header class="site-header" id="site-header"><noscript><div class="inner"><a class="site-name" href="index.html">Joseph Amponsah</a></div></noscript></header>
+
+  <main>
+    <h1>Research</h1>
+
+    <div class="card">
+      <h3>Sustainable aviation fuel from municipal solid waste</h3>
+      <p>Municipal solid waste is cheap, plentiful and mostly landfilled. I model plants that gasify it and turn the syngas into jet fuel, by alcohol-to-jet and Fischer&ndash;Tropsch routes, and estimate what the fuel would cost and how much carbon it would save. One result: waste gasification with alcohol-to-jet upgrading can make low-carbon jet fuel at costs close to fossil jet fuel. Current work asks how much plastic the waste can contain before the fuel stops counting as low-carbon under international accounting rules.</p>
+      <p class="muted">Process modeling (BioSTEAM), techno-economic analysis, life cycle assessment (GREET), uncertainty analysis.</p>
+    </div>
+
+    <div class="card">
+      <h3>Making techno-economic and life cycle studies comparable</h3>
+      <p>Published estimates of what sustainable aviation fuel costs and how much it cuts emissions vary widely. Much of that spread comes from methodological choices, not from the technologies themselves. I harmonize those studies so that pathways can be compared on equal terms.</p>
+    </div>
+
+    <div class="card">
+      <h3>Trustworthy machine learning for gasification</h3>
+      <p>Many machine-learning models of gasification are tested by splitting data at random, so runs from the same reactor end up in both training and testing. I built GasBench, a checked dataset and fixed test that holds out whole studies instead, and found that models which look accurate on random splits do little better than the average on reactors they have not seen. I now study why, combining element balances, reactor physics and the data themselves.</p>
+      <p><a href="software.html">More about GasBench &rarr;</a></p>
+    </div>
+
+    <div class="card">
+      <h3>Particle segregation in fluidized-bed gasifiers</h3>
+      <p>When plastic and biomass are fed together into a fluidized bed, the particles do not always mix: lighter or larger particles can rise and react near the bed surface. My doctoral CFD work uses MFiX to study how this segregation shapes the gas a mixed-feedstock gasifier produces.</p>
+    </div>
+
+    <div class="card">
+      <h3>CFD of reacting particle flows</h3>
+      <p>I use discrete-particle CFD models to study gasification of difficult wastes, such as chlorine-rich medical plastics in downdraft gasifiers, and earlier worked on transport problems in stirred tanks, packed-bed CO<sub>2</sub> adsorption, hydrogen safety in nuclear plants and biomedical flows.</p>
+    </div>
+
+    <div class="card">
+      <h3>Plastic waste pyrolysis</h3>
+      <p>With co-authors, I developed a superstructure optimization of waste plastic pyrolysis that combines thermal, catalytic and plasma routes with machine-learning models, to find which combination of technologies works best.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+</div>
+<script src="site.js"></script>
+</body>
+</html>

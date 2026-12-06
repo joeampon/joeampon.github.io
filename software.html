@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software | Joseph Amponsah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="frame">
+  <header class="site-header" id="site-header"><noscript><div class="inner"><a class="site-name" href="index.html">Joseph Amponsah</a></div></noscript></header>
+
+  <main>
+    <h1>Software</h1>
+
+    <div class="card">
+      <h3>GasBench</h3>
+      <p>A benchmark for predicting syngas composition (H<sub>2</sub>, CO, CO<sub>2</sub>, CH<sub>4</sub>) from gasification conditions and feedstock. It ships a dataset of 336 steady-state runs from 25 published studies, with every value checked against the original paper, and a fixed test that holds out one whole study at a time, so a model is always scored on a gasifier it has never seen.</p>
+      <p>GasBench does not include a prediction model of its own. It judges the models people bring, reports skill against simply predicting the average with a 95&nbsp;% interval, and sets out rules for reporting a result honestly.</p>
+      <pre>pip install gasbench</pre>
+      <p><a class="button" href="https://github.com/joeampon/gasbench" target="_blank" rel="noopener">GasBench on GitHub</a></p>
+      <p class="muted">Python, MIT licence.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+</div>
+<script src="site.js"></script>
+</body>
+</html>

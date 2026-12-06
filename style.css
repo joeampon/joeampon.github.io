@@ -1,0 +1,93 @@
+/* Site style. Colours are set here once. */
+:root {
+  --header: #2b2e3a;
+  --header-text: #ffffff;
+  --page-bg: #e9ebef;
+  --card-bg: #ffffff;
+  --text: #1f2328;
+  --muted: #5a6270;
+  --accent: #1f6f8b;
+  --rule: #e3e6ea;
+  --max: 780px;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.frame { max-width: 1000px; margin: 0 auto; background: var(--card-bg); min-height: 100vh; }
+
+/* Header */
+.site-header { background: var(--header); color: var(--header-text); padding: 34px 0 26px; }
+.site-header .inner, main, .site-footer .inner { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+.site-name { font-size: 1.45rem; font-weight: 700; color: var(--header-text); display: inline-block; margin-bottom: 18px; }
+.site-name:hover { text-decoration: none; }
+.nav { display: flex; flex-wrap: wrap; gap: 8px 34px; margin-bottom: 18px; }
+.nav a { color: var(--header-text); font-weight: 600; font-size: 1rem; padding-bottom: 3px; border-bottom: 2px solid transparent; }
+.nav a:hover { text-decoration: none; border-bottom-color: rgba(255,255,255,0.5); }
+.nav a.active { border-bottom-color: #ffffff; }
+.social { display: flex; gap: 26px; align-items: center; min-height: 22px; }
+.social a { color: var(--header-text); display: inline-flex; opacity: 0.92; }
+.social a:hover { opacity: 1; }
+.social svg { width: 20px; height: 20px; fill: currentColor; }
+
+/* Content */
+main { padding-top: 34px; padding-bottom: 56px; }
+h1 { font-size: 1.8rem; margin: 0 0 26px; }
+h2 { font-size: 1.3rem; margin: 38px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+h3 { font-size: 1.08rem; margin: 26px 0 6px; }
+p { margin: 0 0 16px; }
+.muted { color: var(--muted); }
+
+/* Home: photo beside the introduction */
+/* The photo is shown at 180 px square; a larger photo (at least 400 x 400, named profile.jpg) will look sharper. */
+.intro { display: grid; grid-template-columns: 180px 1fr; gap: 30px; align-items: start; margin-bottom: 10px; }
+.intro img { width: 180px; height: 180px; object-fit: cover; border-radius: 10px; box-shadow: 0 6px 18px rgba(0,0,0,0.18); background: #d9dde3; }
+.intro h2.name { border: none; font-size: 1.9rem; margin: 0 0 2px; padding: 0; }
+.role { color: var(--muted); margin-bottom: 14px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; padding: 0; list-style: none; }
+.tags li { background: #eef3f6; color: #1d4e60; border-radius: 999px; padding: 3px 12px; font-size: 0.88rem; }
+
+/* Lists of papers and items */
+.pubs { list-style: none; padding: 0; margin: 0; counter-reset: pub; }
+.pubs li { position: relative; padding: 0 0 16px 34px; }
+.pubs li::before { counter-increment: pub; content: counter(pub) "."; position: absolute; left: 0; color: var(--muted); font-weight: 600; }
+.pubs .title { font-weight: 600; }
+.pubs .venue { font-style: italic; }
+.me { font-weight: 700; }
+
+.card { border: 1px solid var(--rule); border-radius: 10px; padding: 18px 20px; margin: 0 0 18px; }
+.card h3 { margin-top: 0; }
+
+.timeline { list-style: none; padding: 0; margin: 0; }
+.timeline li { display: grid; grid-template-columns: 170px 1fr; gap: 16px; padding: 0 0 14px; }
+.timeline .when { color: var(--muted); }
+
+.button { display: inline-block; background: var(--accent); color: #fff; padding: 8px 18px; border-radius: 6px; font-weight: 600; }
+.button:hover { text-decoration: none; opacity: 0.9; }
+
+code, pre { font-family: Consolas, "SFMono-Regular", Menlo, monospace; font-size: 0.92em; }
+pre { background: #f4f6f8; border: 1px solid var(--rule); border-radius: 6px; padding: 10px 14px; overflow-x: auto; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--rule); padding: 18px 0 30px; color: var(--muted); font-size: 0.9rem; }
+
+/* Phones */
+@media (max-width: 680px) {
+  body { font-size: 16px; }
+  .intro { grid-template-columns: 1fr; }
+  .intro img { width: 180px; height: 180px; }
+  .nav { gap: 6px 20px; }
+  .timeline li { grid-template-columns: 1fr; gap: 0; }
+}
