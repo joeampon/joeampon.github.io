@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Joseph Amponsah</title>
-  <meta name="description" content="Joseph Amponsah, PhD candidate at Iowa State University: AI and machine learning for clean fuels, physics-informed models of gasification, sustainable aviation fuel, techno-economic and life cycle assessment, and CFD.">
+  <meta name="description" content="Joseph Amponsah, PhD candidate at Iowa State University: AI and machine learning for thermochemical conversion of municipal solid waste, plastics and biomass to sustainable aviation fuel; gasification, pyrolysis, CFD, techno-economic analysis and life cycle assessment.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,22 +19,24 @@
       <div>
         <h2 class="name">Joseph Amponsah</h2>
         <div class="role">PhD Candidate, Mechanical Engineering, Iowa State University</div>
-        <p>I build AI and machine learning tools, grounded in physics, that help turn what we throw away into the fuel that flies planes. My work brings together machine learning, computational fluid dynamics, and the techno-economic and life cycle models that decide whether a clean-fuel plant ever gets built.</p>
+        <p>I develop physics-informed artificial intelligence and machine learning models for the thermochemical conversion of municipal solid waste, plastics and biomass into sustainable aviation fuel and other low-carbon fuels. My work connects machine learning, computational fluid dynamics, and process modeling with techno-economic analysis and life cycle assessment.</p>
       </div>
     </section>
 
-    <p>Gasification can turn plastic, paper and wood waste into syngas, and syngas into jet fuel. But the reactors are messy and the plants are expensive, so engineers lean on models to decide what to build, and more and more of those models use machine learning. That made me ask a simple question: when can we trust an AI model with a real engineering decision? Most published models are tested on data from the same reactors they learned from. So I built <a href="software.html">GasBench</a>, an open benchmark of 336 checked runs from 25 studies that hides whole studies during training and asks models to predict them. The result was humbling: models that look strong on a random test do little better than predicting the average on a study they have never seen.</p>
+    <p>Thermochemical routes such as gasification and pyrolysis can convert heterogeneous wastes into syngas and liquid intermediates, and then into jet fuel through Fischer&ndash;Tropsch and alcohol-to-jet upgrading. Because these reactors are complex and the plants are capital-intensive, design decisions depend heavily on models, and machine learning is increasingly used to predict reactor performance. That raises a central question in my work: when can a machine-learning model be trusted for a real engineering decision? Most published gasification models are validated on data from the same reactors they were trained on. I built <a href="software.html">GasBench</a>, an open benchmark of 336 curated gasification runs from 25 studies that holds out entire studies during testing. Models that perform well under random splits do little better than predicting the mean on studies they have not seen.</p>
 
-    <p>If data alone is not enough, models need physics. I am now building machine learning on top of mass and element balances, so predictions always respect what the chemistry allows, and using CFD of fluidized beds to see how plastic and biomass particles mix inside the reactor. To me, this is what AI for science should be: fast, grounded, and honest about where it stops working.</p>
+    <p>My current work addresses that gap by building hybrid models that combine machine learning with element balances and reactor physics, so predictions remain thermodynamically consistent beyond the training data. I also use MFiX CFD to study particle segregation of plastic and biomass in fluidized-bed gasifiers, and process models in BioSTEAM and GREET to evaluate the cost and carbon intensity of waste-derived sustainable aviation fuel.</p>
 
-    <p>I trained as a mechanical engineer at Cape Coast Technical University in Ghana, where I used CFD on everything from stirred tanks and packed beds to hydrogen safety in nuclear plants and blood flow in heart valves. At Iowa State University I brought that grounding in fluids into energy, building process models, techno-economic analyses and life cycle assessments of waste-to-fuel plants with machine learning at their core. I expect to complete my PhD in spring 2027 and am looking for postdoctoral and research scientist positions, especially at national laboratories. If you work on AI for science or clean fuels, I would be glad to talk.</p>
+    <p>I trained as a mechanical engineer at Cape Coast Technical University in Ghana, where I applied CFD to stirred tanks, packed beds, hydrogen safety in nuclear plants and cardiovascular flows. At Iowa State University I brought that background in transport phenomena to thermochemical conversion and energy systems. I expect to complete my PhD in spring 2027 and am seeking postdoctoral and research scientist positions, particularly at national laboratories. If you work on AI for science, thermochemical conversion or sustainable fuels, I would be glad to talk.</p>
 
     <h2>Research interests</h2>
     <ul class="tags">
       <li>AI for energy and fuels</li>
       <li>Physics-informed machine learning</li>
       <li>Trustworthy ML and benchmarking</li>
-      <li>Gasification</li>
+      <li>Thermochemical conversion</li>
+      <li>Gasification and pyrolysis</li>
+      <li>Municipal solid waste, plastics and biomass</li>
       <li>Sustainable aviation fuel</li>
       <li>Techno-economic analysis</li>
       <li>Life cycle assessment</li>
